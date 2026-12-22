@@ -1,0 +1,242 @@
+{
+ "meta": [
+  [
+   "meta",
+   {
+    "content": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no",
+    "name": "viewport"
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "google-site-verification",
+    "content": "RzMndgIDSKdlBvuwjkl-9xoa1D9nNRJvnlTlwLNrzoY"
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "robots",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   }
+  ],
+  [
+   "link",
+   {
+    "rel": "canonical",
+    "href": "https://YOUR_DOMAIN.com/"
+   }
+  ],
+  [
+   "link",
+   {
+    "rel": "icon",
+    "type": "image/jpeg",
+    "href": "/diginexa-logo.jpg"
+   }
+  ],
+  [
+   "link",
+   {
+    "rel": "apple-touch-icon",
+    "href": "/diginexa-logo.jpg"
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "description",
+    "content": "NordVPN buy from Bangladesh at the lowest price with bKash & Nagad. DigiNexa offers instant automated delivery for NordVPN, ExpressVPN, ProtonVPN, Surfshark, 9Proxy, Hotmail/Outlook, ChatGPT Plus, CapCut Pro, and Virtual OTP Numbers in BD."
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "keywords",
+    "content": "nord vpn buy from bangladesh, nordvpn buy from bangladesh, nordvpn buy in bangladesh, nord vpn price in bangladesh, buy nordvpn bd, nordvpn bkash nagad, cheap nordvpn bangladesh, nordvpn 7 days 1 month bd, diginexa, diginexa store, YOUR_DOMAIN.com, premium vpn buy bangladesh, buy vpn with bkash, buy vpn using nagad, expressvpn buy from bangladesh, protonvpn buy bangladesh, surfshark vpn buy bd, hma vpn buy bangladesh, pia vpn buy bd, cyberghost vpn buy bd, ipvanish vpn buy bd, 9proxy buy bangladesh, residential proxy buy bd, socks5 proxy buy bkash, hotmail trusted buy bangladesh, outlook trusted buy bd, edu mail buy bangladesh, chatgpt plus buy bangladesh, capcut pro buy bangladesh, gemini pro buy bangladesh, virtual number buy bd, otp number buy bangladesh, instant delivery digital store bangladesh"
+   }
+  ],
+  [
+   "meta",
+   {
+    "property": "og:title",
+    "content": "DigiNexa — NordVPN Buy from Bangladesh | Premium VPN, Proxy & Digital Store BD"
+   }
+  ],
+  [
+   "meta",
+   {
+    "property": "og:description",
+    "content": "Buy NordVPN, ExpressVPN, ProtonVPN, Surfshark, 9Proxy, Hotmail/Outlook & ChatGPT Plus from Bangladesh using bKash & Nagad. Instant automated delivery 24/7."
+   }
+  ],
+  [
+   "meta",
+   {
+    "property": "og:type",
+    "content": "website"
+   }
+  ],
+  [
+   "meta",
+   {
+    "property": "og:locale",
+    "content": "en_US"
+   }
+  ],
+  [
+   "meta",
+   {
+    "property": "og:url",
+    "content": "https://YOUR_DOMAIN.com/"
+   }
+  ],
+  [
+   "meta",
+   {
+    "property": "og:image",
+    "content": "https://YOUR_DOMAIN.com/diginexa-logo.jpg"
+   }
+  ],
+  [
+   "meta",
+   {
+    "property": "og:site_name",
+    "content": "DigiNexa"
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "twitter:card",
+    "content": "summary_large_image"
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "twitter:title",
+    "content": "DigiNexa — NordVPN Buy from Bangladesh | Premium VPN & Proxy Store BD"
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "twitter:description",
+    "content": "NordVPN buy from Bangladesh with bKash & Nagad. Instant automated delivery for VPNs, 9Proxy, Hotmail/Outlook & AI Subscriptions."
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "twitter:image",
+    "content": "https://YOUR_DOMAIN.com/diginexa-logo.jpg"
+   }
+  ],
+  [
+   "meta",
+   {
+    "name": "theme-color",
+    "content": "#3b82f6"
+   }
+  ],
+  [
+   "link",
+   {
+    "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+    "rel": "stylesheet"
+   }
+  ]
+ ],
+ "title": "DigiNexa — NordVPN Buy from Bangladesh | Premium VPN, Proxy & Digital Store BD",
+ "ld": "{\n      \"@context\": \"https://schema.org\",\n      \"@graph\": [\n        {\n          \"@type\": [\"Organization\", \"OnlineStore\"],\n          \"@id\": \"https://YOUR_DOMAIN.com/#organization\",\n          \"url\": \"https://YOUR_DOMAIN.com/\",\n          \"logo\": \"https://YOUR_DOMAIN.com/diginexa-logo.jpg\",\n          \"name\": \"DigiNexa\",\n          \"alternateName\": [\"DigiNexa Store\", \"DigiNexa Digital Store\", \"DigiNexa BD\"],\n          \"description\": \"DigiNexa is Bangladesh's trusted digital marketplace to buy NordVPN from Bangladesh, ExpressVPN, ProtonVPN, Surfshark, 9Proxy, Hotmail/Outlook accounts, ChatGPT Plus, and Virtual OTP Numbers with instant automated delivery via bKash and Nagad.\",\n          \"areaServed\": {\n            \"@type\": \"Country\",\n            \"name\": \"Bangladesh\"\n          },\n          \"currenciesAccepted\": \"BDT\",\n          \"paymentAccepted\": \"bKash, Nagad, Rocket, Binance Pay, USDT\",\n          \"sameAs\": [\"https://t.me/YOUR_TELEGRAM_USERNAME\"],\n          \"contactPoint\": {\n            \"@type\": \"ContactPoint\",\n            \"contactType\": \"customer support\",\n            \"url\": \"https://t.me/YOUR_TELEGRAM_USERNAME\",\n            \"availableLanguage\": [\"English\", \"Bengali\"]\n          }\n        },\n        {\n          \"@type\": \"WebSite\",\n          \"@id\": \"https://YOUR_DOMAIN.com/#website\",\n          \"url\": \"https://YOUR_DOMAIN.com/\",\n          \"name\": \"DigiNexa\",\n          \"description\": \"NordVPN Buy from Bangladesh &amp; Premium Digital Subscriptions Store\",\n          \"publisher\": {\n            \"@id\": \"https://YOUR_DOMAIN.com/#organization\"\n          }\n        },\n        {\n          \"@type\": \"ItemList\",\n          \"name\": \"Best Selling Digital Products in Bangladesh\",\n          \"itemListElement\": [\n            {\n              \"@type\": \"ListItem\",\n              \"position\": 1,\n              \"item\": {\n                \"@type\": \"Product\",\n                \"name\": \"NordVPN Premium Account (Buy from Bangladesh)\",\n                \"description\": \"Buy NordVPN in Bangladesh with bKash and Nagad. Instant automated delivery for 7 Days &amp; 30 Days plans.\",\n                \"brand\": { \"@type\": \"Brand\", \"name\": \"NordVPN\" },\n                \"offers\": {\n                  \"@type\": \"Offer\",\n                  \"priceCurrency\": \"BDT\",\n                  \"availability\": \"https://schema.org/InStock\",\n                  \"url\": \"https://YOUR_DOMAIN.com/?product=nord-vpn-\"\n                }\n              }\n            },\n            {\n              \"@type\": \"ListItem\",\n              \"position\": 2,\n              \"item\": {\n                \"@type\": \"Product\",\n                \"name\": \"ExpressVPN, ProtonVPN, Surfshark &amp; HMA VPN (Bangladesh)\",\n                \"description\": \"Buy ExpressVPN, ProtonVPN, Surfshark, PIA, CyberGhost, and HMA VPN in Bangladesh with instant delivery.\",\n                \"offers\": {\n                  \"@type\": \"Offer\",\n                  \"priceCurrency\": \"BDT\",\n                  \"availability\": \"https://schema.org/InStock\",\n                  \"url\": \"https://YOUR_DOMAIN.com/\"\n                }\n              }\n            },\n            {\n              \"@type\": \"ListItem\",\n              \"position\": 3,\n              \"item\": {\n                \"@type\": \"Product\",\n                \"name\": \"9Proxy &amp; Residential Proxies Bangladesh\",\n                \"description\": \"Buy 9Proxy 50 IP / 100 IP and SOCKS5 residential proxies in BD via bKash and Nagad.\",\n                \"offers\": {\n                  \"@type\": \"Offer\",\n                  \"priceCurrency\": \"BDT\",\n                  \"availability\": \"https://schema.org/InStock\",\n                  \"url\": \"https://YOUR_DOMAIN.com/\"\n                }\n              }\n            },\n            {\n              \"@type\": \"ListItem\",\n              \"position\": 4,\n              \"item\": {\n                \"@type\": \"Product\",\n                \"name\": \"Hotmail &amp; Outlook Trusted Accounts + ChatGPT Plus &amp; CapCut Pro BD\",\n                \"description\": \"Buy aged Hotmail/Outlook Trusted accounts, ChatGPT Plus, Gemini Pro, CapCut Pro, and Virtual OTP Numbers in Bangladesh.\",\n                \"offers\": {\n                  \"@type\": \"Offer\",\n                  \"priceCurrency\": \"BDT\",\n                  \"availability\": \"https://schema.org/InStock\",\n                  \"url\": \"https://YOUR_DOMAIN.com/\"\n                }\n              }\n            }\n          ]\n        },\n        {\n          \"@type\": \"FAQPage\",\n          \"mainEntity\": [\n            {\n              \"@type\": \"Question\",\n              \"name\": \"How can I buy NordVPN from Bangladesh?\",\n              \"acceptedAnswer\": {\n                \"@type\": \"Answer\",\n                \"text\": \"You can buy NordVPN from Bangladesh easily on DigiNexa (YOUR_DOMAIN.com). Select NordVPN, choose your 7-day or 30-day plan, pay with bKash, Nagad, or USDT, and receive your account credentials instantly via automated delivery.\"\n              }\n            },\n            {\n              \"@type\": \"Question\",\n              \"name\": \"Can I buy VPN and Proxies in Bangladesh using bKash or Nagad?\",\n              \"acceptedAnswer\": {\n                \"@type\": \"Answer\",\n                \"text\": \"Yes! DigiNexa accepts bKash, Nagad, Rocket, and Binance Pay / USDT for all VPNs (NordVPN, ExpressVPN, ProtonVPN, Surfshark, HMA, PIA), 9Proxy packages, Hotmail/Outlook accounts, and AI subscriptions.\"\n              }\n            },\n            {\n              \"@type\": \"Question\",\n              \"name\": \"Is DigiNexa legit and does it offer instant delivery?\",\n              \"acceptedAnswer\": {\n                \"@type\": \"Answer\",\n                \"text\": \"Yes, DigiNexa is a trusted digital marketplace in Bangladesh with 24/7 automated instant delivery and dedicated Telegram support (@YOUR_TELEGRAM_USERNAME).\"\n              }\n            },\n            {\n              \"@type\": \"Question\",\n              \"name\": \"What other digital services are available on DigiNexa?\",\n              \"acceptedAnswer\": {\n                \"@type\": \"Answer\",\n                \"text\": \"Besides NordVPN and premium VPNs, DigiNexa offers 9Proxy residential proxies, aged Hotmail &amp; Outlook Trusted mail accounts, Virtual OTP numbers, ChatGPT Plus, Gemini Pro, and CapCut Pro at affordable BDT prices.\"\n              }\n            }\n          ]\n        }\n      ]\n    }",
+ "headScripts": [
+  "https://cdn.tailwindcss.com",
+  "https://cdn.lordicon.com/lordicon.js",
+  "https://telegram.org/js/telegram-web-app.js",
+  "https://cdn.jsdelivr.net/npm/sweetalert2@11"
+ ],
+ "bodyScripts": [
+  "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit",
+  "https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"
+ ],
+ "seq": [
+  {
+   "t": "js",
+   "v": 0
+  },
+  {
+   "t": "js",
+   "v": 1
+  },
+  {
+   "t": "js",
+   "v": 2
+  },
+  {
+   "t": "js",
+   "v": 3
+  },
+  {
+   "t": "js",
+   "v": 4
+  },
+  {
+   "t": "js",
+   "v": 5
+  },
+  {
+   "t": "js",
+   "v": 6
+  },
+  {
+   "t": "js",
+   "v": 7
+  },
+  {
+   "t": "js",
+   "v": 8
+  },
+  {
+   "t": "js",
+   "v": 9
+  },
+  {
+   "t": "js",
+   "v": 10
+  },
+  {
+   "t": "js",
+   "v": 11
+  },
+  {
+   "t": "js",
+   "v": 12
+  },
+  {
+   "t": "js",
+   "v": 13
+  },
+  {
+   "t": "src",
+   "v": "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+  },
+  {
+   "t": "src",
+   "v": "https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"
+  },
+  {
+   "t": "js",
+   "v": 14
+  },
+  {
+   "t": "js",
+   "v": 15
+  },
+  {
+   "t": "js",
+   "v": 16
+  }
+ ]
+}

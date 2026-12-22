@@ -1,0 +1,49 @@
+rules_version = '2';
+// ⚠️ টেস্ট মোড রুলস: ব্যালেন্স/অর্ডার ক্লায়েন্ট থেকে লেখা হয়, তাই আসল ব্যবসার আগে Cloud Functions এ সরান।
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // অ্যাডমিন সব কালেকশনে পড়া/লেখা করতে পারবে (অ্যাডমিন প্যানেলের জন্য)
+    match /{document=**} { allow read, write: if isAdmin(); }
+    match /admins/{uid} { allow read: if owner(uid); }
+
+    function signedIn() { return request.auth != null; }
+    function owner(uid) { return signedIn() && request.auth.uid == uid; }
+    // অ্যাডমিন প্যানেলের অ্যাডমিন: admins/{uid} ডকুমেন্ট থাকলে (প্রথম অ্যাডমিন Firebase Console থেকে যোগ করুন)
+    function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+
+    // পাবলিক: সেটিংস, প্রোডাক্ট, ফিড (লেখা শুধু Firebase Console থেকে)
+    match /settings/{id}  { allow read: if true; allow write: if false; }
+    match /products/{id}  { allow read: if true; allow write: if false; }
+    match /coupons/{id}   { allow read: if signedIn(); allow write: if false; }
+    match /feed/{id}      { allow read: if true; allow create: if signedIn(); }
+
+    // ইউজার: নিজেরটা পুরো, অন্যের শুধু balance (ট্রান্সফারের জন্য — টেস্ট মোড)
+    match /users/{uid} {
+      allow read: if owner(uid);
+      allow create: if owner(uid);
+      allow update: if owner(uid) ||
+        (signedIn() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['balance']));
+    }
+    match /profiles/{uid} { allow read: if signedIn(); allow create, update: if owner(uid); }
+
+    match /orders/{id} {
+      allow read, delete: if signedIn() && resource.data.uid == request.auth.uid;
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+      allow update: if signedIn() && resource.data.uid == request.auth.uid;
+    }
+    match /screenshots/{id}  {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+    }
+    match /withdrawals/{id}  {
+      allow read: if signedIn() && resource.data.uid == request.auth.uid;
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid;
+    }
+    match /transfers/{id} {
+      allow read: if signedIn() && (resource.data.senderUid == request.auth.uid || resource.data.receiverUid == request.auth.uid);
+      allow create: if signedIn() && request.resource.data.senderUid == request.auth.uid;
+    }
+    // স্টক (বিক্রয়যোগ্য অ্যাকাউন্ট): ক্লায়েন্ট-অ্যালোকেশনের জন্য সাইন-ইন ইউজার পড়তে পারে — ঝুঁকিপূর্ণ
+    match /stocks/{id} { allow read, update: if signedIn(); }
+  }
+}

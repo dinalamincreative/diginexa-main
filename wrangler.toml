@@ -1,0 +1,4 @@
+name = "diginexa"
+pages_build_output_dir = "./dist"
+compatibility_date = "2024-11-01"
+# সিক্রেট এখানে লিখবেন না — Cloudflare Dashboard / `wrangler pages secret put` দিয়ে দিন।
